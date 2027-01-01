@@ -1,1 +1,18 @@
-
+{
+  "schemaVersion": 1,
+  "id": "more_ores",
+  "version": "1.0.0",
+  "name": "More Ores",
+  "description": "Adds exciting new ores to Minecraft!",
+  "authors": ["FalconX998"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.falconx998.moreores.MoreOres"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
